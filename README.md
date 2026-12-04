@@ -13,6 +13,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0031-next-permutation](https://github.com/aagamjain24/LeetCode-Solutions-DSA/tree/main/0031-next-permutation/) | Medium |
 | [0046-permutations](https://github.com/aagamjain24/LeetCode-Solutions-DSA/tree/main/0046-permutations/) | Medium |
 | [0053-maximum-subarray](https://github.com/aagamjain24/LeetCode-Solutions-DSA/tree/main/0053-maximum-subarray/) | Medium |
+| [0075-sort-colors](https://github.com/aagamjain24/LeetCode-Solutions-DSA/tree/main/0075-sort-colors/) | Medium |
 | [0078-subsets](https://github.com/aagamjain24/LeetCode-Solutions-DSA/tree/main/0078-subsets/) | Medium |
 | [0079-word-search](https://github.com/aagamjain24/LeetCode-Solutions-DSA/tree/main/0079-word-search/) | Medium |
 | [0090-subsets-ii](https://github.com/aagamjain24/LeetCode-Solutions-DSA/tree/main/0090-subsets-ii/) | Medium |
@@ -236,6 +237,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0019-remove-nth-node-from-end-of-list](https://github.com/aagamjain24/LeetCode-Solutions-DSA/tree/main/0019-remove-nth-node-from-end-of-list/) | Medium |
 | [0026-remove-duplicates-from-sorted-array](https://github.com/aagamjain24/LeetCode-Solutions-DSA/tree/main/0026-remove-duplicates-from-sorted-array/) | Easy |
 | [0031-next-permutation](https://github.com/aagamjain24/LeetCode-Solutions-DSA/tree/main/0031-next-permutation/) | Medium |
+| [0075-sort-colors](https://github.com/aagamjain24/LeetCode-Solutions-DSA/tree/main/0075-sort-colors/) | Medium |
 | [0160-intersection-of-two-linked-lists](https://github.com/aagamjain24/LeetCode-Solutions-DSA/tree/main/0160-intersection-of-two-linked-lists/) | Easy |
 | [0202-happy-number](https://github.com/aagamjain24/LeetCode-Solutions-DSA/tree/main/0202-happy-number/) | Easy |
 | [0283-move-zeroes](https://github.com/aagamjain24/LeetCode-Solutions-DSA/tree/main/0283-move-zeroes/) | Easy |
@@ -298,6 +300,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 ## Sorting
 | Problem Name | Difficulty |
 | ------- | ------- |
+| [0075-sort-colors](https://github.com/aagamjain24/LeetCode-Solutions-DSA/tree/main/0075-sort-colors/) | Medium |
 | [0268-missing-number](https://github.com/aagamjain24/LeetCode-Solutions-DSA/tree/main/0268-missing-number/) | Easy |
 | [0295-find-median-from-data-stream](https://github.com/aagamjain24/LeetCode-Solutions-DSA/tree/main/0295-find-median-from-data-stream/) | Hard |
 | [0645-set-mismatch](https://github.com/aagamjain24/LeetCode-Solutions-DSA/tree/main/0645-set-mismatch/) | Easy |
@@ -546,4 +549,12 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | Problem Name | Difficulty |
 | ------- | ------- |
 | [0005-longest-palindromic-substring](https://github.com/aagamjain24/LeetCode-Solutions-DSA/tree/main/0005-longest-palindromic-substring/) | Medium |
+## Quicksort
+| Problem Name | Difficulty |
+| ------- | ------- |
+| [0075-sort-colors](https://github.com/aagamjain24/LeetCode-Solutions-DSA/tree/main/0075-sort-colors/) | Medium |
+## Bubble Sort
+| Problem Name | Difficulty |
+| ------- | ------- |
+| [0075-sort-colors](https://github.com/aagamjain24/LeetCode-Solutions-DSA/tree/main/0075-sort-colors/) | Medium |
 <!---LeetCode Topics End-->
