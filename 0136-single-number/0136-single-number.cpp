@@ -1,8 +1,10 @@
 class Solution {
 public:
     int singleNumber(vector<int>& nums) {
-        int x=0;
-        for(int n:nums) x^=n;
-        return x;
+        int XOR =0;
+        for(int i=0;i<nums.size();i++){
+            XOR = XOR^nums[i];
+        }
+        return XOR;
     }
 };
