@@ -1,26 +1,32 @@
 class Solution {
 public:
-    void nextPermutation(vector<int>& a) {
-        int n=a.size();
-        if(n>1){
-        int si1=-1;
-        for(int i=n-2;i>=0;i--){
-            if(a[i]<a[i+1]){
-                si1=i;
+    void nextPermutation(vector<int>& nums) {
+        int n = nums.size();
+        int index = -1;
+
+        // Step 1: Find the breakpoint
+        for (int i = n - 2; i >= 0; i--) {
+            if (nums[i] < nums[i + 1]) {
+                index = i;
                 break;
             }
         }
-     if(si1!=-1){
-        int si2=-1;
-        for(int i=si1;i<n;i++){
-            if(a[i]>a[si1]){
-                si2=i;
+
+        // Step 2: If no breakpoint exists
+        if (index == -1) {
+            reverse(nums.begin(), nums.end());
+            return;
+        }
+
+        // Step 3: Find the next greater element and swap
+        for (int j = n - 1; j > index; j--) {
+            if (nums[j] > nums[index]) {
+                swap(nums[index], nums[j]);
+                break;
             }
         }
-        swap(a[si1],a[si2]);
-     }
-        reverse(a.begin()+si1+1,a.end());
-        }
-        
+
+        // Step 4: Reverse the suffix
+        reverse(nums.begin() + index + 1, nums.end());
     }
 };
